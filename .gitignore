@@ -1,0 +1,15 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Saídas temporárias e capturas sensíveis
+*.log
+*.pcap
+*.pot
+wordlists/custom_*.txt
